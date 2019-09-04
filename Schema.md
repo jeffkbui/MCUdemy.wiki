@@ -1,4 +1,4 @@
-#`user`
+# `user`
 
 | column name      | date type        | details                     |
 | ---------------- |:----------------:| ---------------------------:|
@@ -12,7 +12,7 @@
 * index on: `last_name`
 * index on: `email`, `unique: true`
 
-# courses:
+# `courses`
 | column name      | date type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
 |`title`             |string            | null: false, presence: true              |
@@ -23,7 +23,7 @@
 |`duration`          |string            | null: false, presence: true              |
 * index on: `title`, `unique: true`
 
-# lectures:
+# `lectures`
 | column name      | date type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
 |`title`             |string            | null: false, presence: true              |
@@ -31,7 +31,7 @@
 |`author_id`         |integer           | foreign_key, null: false, presence: true |
 |`duration`          |integer           | null: false, presence: true              |
 
-# reviews:
+# `reviews`
 | column name      | date type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
 |`title`             |string            | null: false, presence: true              |
@@ -40,13 +40,13 @@
 |`author_id`         |integer           | foreign_key, null: false, presence: true |
 |`course_id`         |integer           | foreign_key, null: false, presence: true |
   
-# cart
+# `cart`
 | column name      | date type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
 |`course_id`         |integer           | foreign_key, null: false, presence: true |
 |`owner_id`          |integer           | foreign_key, null: false, presence: true |
 
-# wishlist
+# `wishlist`
 | column name      | date type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
 |`course_id`         |integer           | foreign_key, null: false, presence: true |
