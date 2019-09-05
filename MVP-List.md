@@ -1,5 +1,5 @@
 # Summary: 
-> Udemy is an online education platform where students and teachers can purchase and create courses from almost every possible subject.
+> **MCUdemy** is the online **_Marvel Cinematic Universe_** education platform where students and teachers can purchase and create courses from everything known to Marvel!
 
 # MVPs:
 ### 1. **Production README (0.5 days)**
