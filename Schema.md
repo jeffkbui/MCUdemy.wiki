@@ -2,6 +2,7 @@
 
 | column name      | data type        | details                     |
 | ---------------- |:----------------:| ---------------------------:|
+|`id`         |integer           | not null, presence: true |
 | `first_name`       | string           | not null, presence: true |
 | `last_name`      | string           | not null, presence: true |
 | `email`          | string           | not null, presence: true |
@@ -16,6 +17,7 @@
 # `courses`
 | column name      | data type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
+|`id`         |integer           | not null, presence: true |
 |`title`             |string            | not null, presence: true              |
 |`description`       |text            | not null, presence: true              |
 |`student_id`        |integer           | foreign_key                              |
@@ -27,6 +29,7 @@
 # `lectures`
 | column name      | data type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
+|`id`         |integer           | not null, presence: true |
 |`title`             |string            | not null, presence: true              |
 |`body`              |text            | not null, presence: true              | 
 |`author_id`         |integer           | foreign_key, null: false, presence: true |
@@ -35,6 +38,7 @@
 # `reviews`
 | column name      | data type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
+|`id`         |integer           | not null, presence: true |
 |`title`             |string            | not null, presence: true              |
 |`body`              |text            | not null, presence: true              |
 |`rating`            |integer           | not null, presence: true              |
@@ -44,11 +48,11 @@
 # `cart`
 | column name      | data type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
-|`course_id`         |integer           | foreign_key, not null, presence: true |
+|`id`         |integer           | not null, presence: true |
 |`owner_id`          |integer           | foreign_key, not null, presence: true |
 
 # `wishlist`
 | column name      | data type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
-|`course_id`         |integer           | foreign_key, not null, presence: true |
+|`id`         |integer           | not null, presence: true |
 |`owner_id`          |integer           | foreign_key, not null, presence: true |  
