@@ -24,6 +24,8 @@
 |`instructor_id`     |integer           | foreign_key, null: false, presence: true |
 |`price`             |float             | not null, presence: true              |
 |`duration`          |string            | not null, presence: true              |
+|`cart_id`     |integer           | foreign_key|
+|`wishlist_id`     |integer           | foreign_key|
 * index on: `title`, `unique: true`
 
 # `lectures`
