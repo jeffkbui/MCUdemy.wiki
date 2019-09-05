@@ -13,6 +13,7 @@
 * index on: `last_name`
 * index on: `email`, `unique: true`
 * index on: `session_token`
+* `instructor_id` references `user` table
 
 # `courses`
 | column name      | data type        | details                                  |
@@ -27,6 +28,10 @@
 |`cart_id`     |integer           | foreign_key|
 |`wishlist_id`     |integer           | foreign_key|
 * index on: `title`, `unique: true`
+* `student_id` references `user` table
+* `instructor_id` references `user` table
+* `cart_id` references `cart` table
+* `wishlist_id` references `wishlist` table
 
 # `lectures`
 | column name      | data type        | details                                  |
@@ -36,6 +41,7 @@
 |`body`              |text            | not null, presence: true              | 
 |`author_id`         |integer           | foreign_key, null: false, presence: true |
 |`duration`          |integer           | not null, presence: true              |
+* `author_id` references `user` table
 
 # `reviews`
 | column name      | data type        | details                                  |
@@ -46,15 +52,19 @@
 |`rating`            |integer           | not null, presence: true              |
 |`author_id`         |integer           | foreign_key, not null, presence: true |
 |`course_id`         |integer           | foreign_key, not null, presence: true |
+* `author_id` references `user` table
+* `course_id` references `courses` table
   
 # `cart`
 | column name      | data type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
 |`id`         |integer           | primary_key, not null, presence: true |
 |`owner_id`          |integer           | foreign_key, not null, presence: true |
+* `owner_id` references `user` table
 
 # `wishlist`
 | column name      | data type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
 |`id`         |integer           | primary_key, not null, presence: true |
 |`owner_id`          |integer           | foreign_key, not null, presence: true |  
+* `owner_id` references `user` table
