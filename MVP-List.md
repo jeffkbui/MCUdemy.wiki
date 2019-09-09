@@ -19,7 +19,7 @@
    * individual lectures will have a title and content
    * lectures will be attached to each course to construct the course's curriculum
    * lectures can range from readings to videos
-### 6. **Search Bar
+### 6. **Search Bar**
 ### 7. **Create course and instructor reviews (1 day)**
    * reviews will have a title and body
    * each review will have a rating from 1-5 for the course that is reviewed
