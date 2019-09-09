@@ -39,7 +39,8 @@
 |`id`         |integer           | primary_key, not null, presence: true |
 |`title`             |string            | not null, presence: true              |
 |`body`              |text            | not null, presence: true              | 
-|`author_id`         |integer           | foreign_key, null: false, presence: true |
+|`author_id`         |integer           | foreign_key, not null, presence: true |
+|`course_id`          |integer           | foreign_key, not null, presence: true              |
 |`duration`          |integer           | not null, presence: true              |
   * `author_id` references `user` table
 
