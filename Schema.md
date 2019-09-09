@@ -5,7 +5,7 @@
 |`id`         |integer           | primary_key, not null, presence: true |
 | `first_name`       | string           | not null, presence: true |
 | `last_name`      | string           | not null, presence: true |
-| `email`          | string           | not null, presence: true |
+| `email`          | string           | not null, unique: true, presence: true |
 | `password_digest`  | string           | not null, presence: true |
 | `session_token`   | string           | not null, presence: true |
 | `instructor_id`    | integer          |                             |
@@ -19,7 +19,7 @@
 | column name      | data type        | details                                  |
 | ---------------- |:----------------:| ----------------------------------------:|
 |`id`         |integer           | primary_key, not null, presence: true |
-|`title`             |string            | not null, presence: true              |
+|`title`             |string            | not null, unique: true, presence: true              |
 |`description`       |text            | not null, presence: true              |
 |`student_id`        |integer           | foreign_key                              |
 |`instructor_id`     |integer           | foreign_key, null: false, presence: true |
