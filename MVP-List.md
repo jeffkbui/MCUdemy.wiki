@@ -19,18 +19,19 @@
    * individual lectures will have a title and content
    * lectures will be attached to each course to construct the course's curriculum
    * lectures can range from readings to videos
-### 6. **Create course and instructor reviews (1 day)**
+### 6. **Search Bar
+### 7. **Create course and instructor reviews (1 day)**
    * reviews will have a title and body
    * each review will have a rating from 1-5 for the course that is reviewed
    * reviews will be attached to courses
-### 7. **Create instructor view (1 day)**
-   * regular users can sign up to become an instructor by filling a form
-   * instructors will be able to create their own courses
-   * view all taught courses
-   * view all enrolled students
-   * manage courses by editing and/or deleting
 ## Bonus Features
 ### 1. **Shopping cart (0.5 days)**
    * users can add courses to their shopping cart for purchase
 ### 2. **Wishlist (0.5 days)**
    * users can add courses to their wishlist to save for later
+### 3. **Create instructor view (1 day)**
+   * regular users can sign up to become an instructor by filling a form
+   * instructors will be able to create their own courses
+   * view all taught courses
+   * view all enrolled students
+   * manage courses by editing and/or deleting
