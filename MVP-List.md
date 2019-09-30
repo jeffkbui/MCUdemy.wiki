@@ -13,7 +13,6 @@
 ### 4. **Create courses (2 days)**
    * users will be able to search through a variety of courses
    * preview with each course's show page
-   * add courses to cart, wishlist, and purchase courses
    * each will have a duration and price
 ### 5. **Create lectures (2 days)**
    * individual lectures will have a title and content
